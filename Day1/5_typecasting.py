@@ -37,3 +37,4 @@ x="100"
 y=int(x)  # Convert string to integer
 print(y)  # Output: 100
 print(type(y))  # Output: <class 'int'>
+#k = x+y  # This will raise an error because x is a string and y is an integer

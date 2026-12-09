@@ -23,6 +23,13 @@ print(f"List: {my_list}")  # Output: List: [1, 2, 3, 4, 5,2,1,None]
 my_list[0] = 10  # Change the first element of the list
 print(f"Updated List: {my_list}")  # Output: Updated List: [10, 2, 3, 4, 5,2,1,None]
 
+shopping_list = ["milk", "bread", "eggs"]
+shopping_list.append("fruit")
+shopping_list[0] = "coffee"
+
+print(shopping_list)
+
+
 
 #tuple(ordered, immutable, allows duplicate values)
 #ordered means the order of elements is maintained,
